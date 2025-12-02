@@ -1,0 +1,20 @@
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\bin\Debug\CourseWork.exe.config
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\bin\Debug\CourseWork.exe
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\bin\Debug\CourseWork.pdb
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\obj\Debug\CourseWork.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\obj\Debug\CourseWork.Properties.Resources.resources
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\obj\Debug\CourseWork.csproj.GenerateResource.cache
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\obj\Debug\CourseWork.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\obj\Debug\CourseWork.exe
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\obj\Debug\CourseWork.pdb
+C:\Users\User\Desktop\2 курс\ЯП ЛР\CourseWork\obj\Debug\CourseWork.main.resources
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\bin\Debug\CourseWork.exe.config
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\bin\Debug\CourseWork.exe
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\bin\Debug\CourseWork.pdb
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\obj\Debug\CourseWork.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\obj\Debug\CourseWork.main.resources
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\obj\Debug\CourseWork.Properties.Resources.resources
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\obj\Debug\CourseWork.csproj.GenerateResource.cache
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\obj\Debug\CourseWork.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\obj\Debug\CourseWork.exe
+C:\Users\User\Desktop\2 курс\ЯП ПР\КУРС в4\CourseWork\obj\Debug\CourseWork.pdb
